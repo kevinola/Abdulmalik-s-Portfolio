@@ -269,15 +269,15 @@
   .dev-card::before { content:""; position:absolute; inset:8px; border:1px solid rgba(0,0,0,.08); pointer-events:none; }
   .dev-topline { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
   .dev-eyebrow { display:block; margin:0 0 8px; font-size:10px; font-weight:800; letter-spacing:.25em; text-transform:uppercase; }
-  .dev-intro h3.dev-title,
-  #expanded-shell .detail.is-expanded-detail .dev-intro h3.dev-title { 
+  .dev-intro h3.dev-title  #expanded-shell .detail.is-expanded-detail .dev-intro h3.dev-title { 
     margin:0; max-width:430px;
     font:700 clamp(1.65rem,5.5vw,3.1rem)/.92 Arial,Helvetica,sans-serif; 
     letter-spacing:-.065em; text-transform:uppercase; color: rgb(97, 97, 245);}
   .dev-code { border:1px solid var(--dev-ink); padding:6px 8px; font-size:11px; font-weight:800; letter-spacing:.12em; transform:rotate(3deg); }
   .dev-visuals { display:grid; grid-template-columns:.95fr 1.05fr; gap:18px; align-items:center; margin:28px 0 24px; }
   .dev-fingerprint { 
-      width:min(100%,190px); aspect-ratio:1; margin:auto; border-radius:50%; opacity:.58; filter:grayscale(1);
+      width:min(100%,190px); aspect-ratio:1; margin:auto; border-radius:50%; opa,
+city:.58; filter:grayscale(1);
       background-image: url("IMG/Beauty Springs Forth from Knowing Thyself and Devotionmaxxing (1).jpeg");
       background-size: cover;       /* Scales the image to fill the container */
       background-position: center;  /* Centers the image */
@@ -704,7 +704,7 @@
       <div class="detail">
         <div class="dev-intro">
           <div class="dev-stage">
-            <div class="dev-backdrop" aria-hidden="true"><span>CREATIVE</span></div>
+            <div class="dev-backdrop" aria-hidden="true"><span>CREATIVE <hr/> IDEAS</span> </div>
 
             <article class="dev-card">
               <header class="dev-topline">
@@ -726,14 +726,16 @@
                   <div class="dev-cell"><span class="dev-field">Name</span><span class="dev-value">Abdulmalik Akande</span></div>
                   <div class="dev-cell"><span class="dev-field">Known as</span><span class="dev-value">The Creative Developer</span></div>
                 </div>
-                <div class="dev-row"><div class="dev-cell full"><span class="dev-field">Occupation</span><span class="dev-value">Software Developer &amp; Web Developer</span></div></div>
+                <div class="dev-row">
+                  <div class="dev-cell full"><span class="dev-field">Roles</span><span class="dev-value"> Websites &amp; Application Development</span></div>
+                </div>
                 <div class="dev-row">
                   <div class="dev-cell"><span class="dev-field">Based in</span><span class="dev-value dev-small">Lagos, Nigeria</span></div>
-                  <div class="dev-cell"><span class="dev-field">Background</span><span class="dev-value dev-small">Philosophy</span></div>
+                  <div class="dev-cell"><span class="dev-field">Studies</span><span class="dev-value dev-small">Philosophy</span></div>
                 </div>
                 <div class="dev-row">
                   <div class="dev-cell"><span class="dev-field">Currently</span><span class="dev-value dev-small">NYSC Corps Member</span></div>
-                  <div class="dev-cell"><span class="dev-field">Interested in</span><span class="dev-value dev-small">Software engineering · AI · Open source</span></div>
+                  <div class="dev-cell"><span class="dev-field">Interested in</span><span class="dev-value dev-small">Frontend · Mobile App · Backend Development</span></div>
                 </div>
                 <div class="dev-row"><div class="dev-cell full"><span class="dev-field">Email</span><span class="dev-value dev-small dev-email"><a class="contact-link" href="mailto:abdulmalikakande4@gmail.com">abdulmalikakande4@gmail.com</a></span></div></div>
                 <div class="dev-row"><div class="dev-cell full"><span class="dev-field">Personal principle</span><span class="dev-value dev-small">Turning ideas into experiences that feel different.</span></div></div>
@@ -744,7 +746,7 @@
 
             <div class="dev-bio">
               <span class="dev-eyebrow">The longer version</span>
-              <p>I'm Abdulmalik Akande, a software developer and web developer based in Lagos, Nigeria. I enjoy learning how technology works and using that knowledge to build practical digital experiences.</p>
+              <p>I'm Abdulmalik Akande, a software developer, I build websites and hybrid mobile apps with Angular, Cordova, HTML, CSS and JS. Based in Lagos, Nigeria. I enjoy learning how technology works and using that knowledge to build practical digital experiences.</p>
               <p>My background is in Philosophy, which has strengthened the way I approach questions, analyse problems and think critically. I bring that perspective into my development journey, alongside curiosity, persistence and a commitment to continuous learning.</p>
             </div>
           </div>
@@ -828,7 +830,7 @@
               <p class="project-meta">Backend: Google Firebase — each incident is a document in the Firestore "reports" collection, readable only by email/password-authenticated users. Built and tested
                 with Node.js, Firebase CLI and the Android SDK; packaged as an Android APK and
                 also deployable to Firebase Hosting.</p>
-              <a class="contact-link" href="https://drive.google.com/file/d/1xK2IR-QwRmbMRoJfoBRaWX4zqdHS7rim/view?usp=drivesdk" target="_blank" rel="noopener">Live demo ↗</a>
+              <a class="contact-link" href="https://drive.google.com/file/d/1xK2IR-QwRmbMRoJfoBRaWX4zqdHS7rim/view?usp=drivesdk" target="_blank" rel="noopener">Download APK ↗</a>
             </div>
           </article>
 
@@ -878,7 +880,7 @@
                 <li>Native Android experience</li>
               </ul>
               <p class="project-meta">An open-source Kotlin manga app from GitHub, extended with our own features. Link leads to Github repospitory of the project (still in development)</p>
-              <a class="contact-link" href="https://404" target="_blank" rel="noopener">Live demo ↗</a>
+              <a class="contact-link" href="https://404" target="_blank" rel="noopener">No Live demo x</a>
             </div>
           </article>
 
@@ -922,15 +924,15 @@
       <div class="detail">
         <h3>TECHNICAL SKILLS</h3>
         <div class="skill-group"><b>Frontend</b><p>HTML5 · CSS · JavaScript</p></div>
-        <div class="skill-group"><b>Backend &amp; Databases</b><p>PHP · SQL · JavaScript · TypeScript</p></div>
+        <div class="skill-group"><b>Backend &amp; Databases</b><p>JavaScript · TypeScript · PHP · SQL</p></div>
         <div class="skill-group"><b>Programming</b><p>Python</p></div>
 
-        <div class="skill-group"><b>FRAMWORKS</b><p>Angular · Laravel</p></div>
+        <div class="skill-group"><b>FRAMWORKS</b><p>Angular · Cordova · Laravel</p></div>
 
         <div class="skill-group"><b>Other</b><p>Microsoft Office · AI TOOLS</p></div>
         <div class="skill-group"><b>Professional strengths</b><div class="soft-skills"><span>Problem-solving</span><span>Communication</span><span>Teamwork</span><span>Attention to detail</span><span>Adaptability</span><span>Fast learner</span></div></div>
         <p style="margin-top:22px">I continue to develop my technical skills through practical projects, independent learning and experimentation.</p>
-        <p class="small" style="margin-top:14px">Skills listed here are based on my CV. Frameworks and tools can be added as project experience is confirmed.</p>
+        <!--p class="small" style="margin-top:14px">Skills listed here are based on my CV. Frameworks and tools can be added as project experience is confirmed.</p-->
       </div>
     </section>
 
@@ -970,7 +972,7 @@
             <h3>Connect</h3>
             <div class="social-links">
                 <a href="https://github.com/kevinola" aria-label="GitHub"><i class="fa fa-brands fa-github">.</i></a>
-                <a href="will-get-back-on-that" aria-label="LinkedIn"><i class="fa fa-brands fa-linkedin-square">.</i></a>
+                <a href="https://www,linkedin.com/in/abdulmalik-akande-795a37449?utm_source=share_via&utm_content=profile&utm_medium=member_andriod" aria-label="LinkedIn"><i class="fa fa-brands fa-linkedin-square">.</i></a>
                 <a href="mailto:abdulmalikakande4@gmail.com" aria-label="Email"><i class="fa fa-regular fa-envelope">.</i></a>
             </div>
         </div>
